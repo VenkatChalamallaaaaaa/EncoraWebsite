@@ -1,0 +1,40 @@
+.custom-nav {
+  background: linear-gradient(90deg, #001a72, #4b00b4);
+  padding: 18px 0;
+  transition: 0.3s ease;
+}
+
+.custom-nav:hover {
+  background: linear-gradient(90deg, #002594, #6e00ff);
+}
+
+/* BRAND TEXT – bigger + more premium */
+.brand-text {
+  font-weight: 800;
+  font-size: 32px;        /* increased size */
+  color: #ffffff !important;
+  letter-spacing: 1px;
+}
+
+/* NAV ITEMS CONTAINER */
+.nav-item {
+  margin-left: 25px;      /* MORE SPACE BETWEEN MENU ITEMS */
+}
+
+/* NAV BUTTONS */
+.nav-link {
+  font-size: 20px;        /* bigger font */
+  padding: 10px 20px;
+  border-radius: 22px;
+  color: #e5e5e5 !important;
+  background: rgba(255, 255, 255, 0.08);
+  transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.nav-link:hover {
+  color: #ffffff !important;
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 0 10px #ffffff, 0 0 15px #bb00ff;
+  transform: scale(1.15);
+}
